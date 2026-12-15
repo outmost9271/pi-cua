@@ -1,0 +1,17 @@
+node_modules/
+.pi/
+.env
+.env.*
+*.tgz
+*.p12
+*.crt
+*.cer
+dist/
+*.pfx
+*.pem
+*.key
+config.json
+cua.json
+*.log
+*.tmp
+*.lock

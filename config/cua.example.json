@@ -1,0 +1,12 @@
+{
+  "default": "office",
+  "endpoints": [
+    {
+      "name": "office",
+      "ip": "127.0.0.1",
+      "port": 9210,
+      "psk": "CHANGE_ME",
+      "fingerprint": null
+    }
+  ]
+}

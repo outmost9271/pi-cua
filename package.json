@@ -1,0 +1,27 @@
+{
+  "name": "pi-cua",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "Pi 原生 Windows 桌面工具",
+  "repository": { "type": "git", "url": "git+https://github.com/outmost9271/pi-cua.git" },
+  "keywords": ["pi-package"],
+  "license": "MIT",
+  "engines": { "node": ">=22.19.0" },
+  "pi": { "extensions": ["./extension/index.ts"] },
+  "files": ["extension", "config/cua.example.json"],
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test tests/plugin.test.ts",
+    "test:integration": "dotnet build \"${PI_CUA_SERVER_DIR:-../pi-cua-server}/tests/fixture\" -c Release && node --experimental-strip-types --test tests/*.test.ts"
+  },
+  "dependencies": { "websocket-driver": "0.8.3" },
+  "peerDependencies": { "@earendil-works/pi-coding-agent": "*", "typebox": "*" },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "1.10.0",
+    "@types/node": "22.19.19",
+    "@types/ws": "^8.18.1",
+    "typebox": "1.3.27",
+    "typescript": "~5.9.3",
+    "ws": "^8.19.0"
+  }
+}
